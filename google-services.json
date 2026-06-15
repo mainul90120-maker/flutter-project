@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "736992640342",
+    "project_id": "al-rifat-academy-a860b",
+    "storage_bucket": "al-rifat-academy-a860b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:736992640342:android:c122b1c2c65c964f89eaf7",
+        "android_client_info": {
+          "package_name": "com.alrifatacademy.al_rifat_academy"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAuRCAlIIpagTTAABkb4C6bBXfL9q_AEyM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

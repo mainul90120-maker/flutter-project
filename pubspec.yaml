@@ -1,0 +1,40 @@
+name: al_rifat_academy
+description: AL-RIFAT ACADEMY Attendance App
+
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Firebase
+  firebase_core: ^3.1.0
+  cloud_firestore: ^5.1.0
+  firebase_storage: ^12.1.0
+
+  # Camera & ML
+  camera: ^0.10.5+9
+  google_mlkit_face_detection: ^0.11.0
+
+  # Image
+  image: ^4.1.7
+  image_picker: ^1.0.7
+
+  # HTTP (Google Sheets Apps Script)
+  http: ^1.2.1
+
+  # UI
+  cupertino_icons: ^1.0.6
+  intl: ^0.19.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
